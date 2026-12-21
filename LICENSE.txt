@@ -1,0 +1,10 @@
+﻿Tapline 1.0 • Personal use license
+© 2026 SlayerDoesThings. All rights reserved where applicable.
+
+SlayerDoesThings permits you to download the official binary, keep a backup and run it on your own Windows devices for personal, noncommercial purposes. You may share the official download link.
+
+No permission is granted to redistribute, sell, sublicense, repackage or publish the app, its modified versions, artwork or documentation, or to present this product as your own. No source code or brand license is granted. No permission is granted to republish original wording from these terms as your own policy. These restrictions apply only to rights the publisher holds and do not limit mandatory legal rights, lawful exceptions, independent implementation or use of general ideas.
+
+Use the app only where automated input is permitted. You control its targets and settings. The app is offered as is, without warranties to the extent allowed by law. Nothing here excludes liability that cannot lawfully be excluded.
+
+For other permissions contact SlayerDoesThings via the Tapline GitHub repository. Do not post private information in public issues.

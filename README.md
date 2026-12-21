@@ -1,0 +1,25 @@
+﻿# Tapline · Windows auto clicker
+
+Repeat mouse clicks or keystrokes at a rate you choose. Portable, offline and free for personal use.
+
+**[Download v1.0.0 for Windows x64](https://github.com/SlayerDoesThings/Tapline/releases/download/v1.0.0/Tapline-1.0.0-win-x64.zip)** · [SHA-256](https://github.com/SlayerDoesThings/Tapline/releases/download/v1.0.0/SHA256SUMS.txt) · [Website](https://slayerdoesthings.github.io/Tapline/) · [Release notes](https://github.com/SlayerDoesThings/Tapline/releases)
+
+<img src="simple.png" alt="Tapline simple mode" width="510">
+
+### First run
+
+Extract the ZIP and open Tapline.exe. Requires Windows x64 with .NET Framework 4.8. The app is unsigned. Compare the ZIP's SHA-256 with the checksum before running.
+
+Choose **Test speed** to simulate a run. For your first live test, set a small action limit under Advanced. Move the pointer to a harmless target and press **F6**. Press **Esc** to stop. Function keys pass through to the foreground app.
+
+### Controls
+
+- Left, right and middle clicks, or keyboard output with case selection
+- Toggle or hold with F1–F12, delayed start and live counts
+- Per second, minute, hour or day rates, random ranges and adjustable press duration
+- Fixed coordinates, double clicks, edge and corner stops, time and action limits
+- 500 per second by default at maximum, experimental rates up to 1,000. Throughput varies with the receiving app and system load.
+
+[Advanced view](advanced.png) · [Personal use license](LICENSE.txt) · [Privacy](PRIVACY.txt)
+
+© 2026 SlayerDoesThings. Share the download link. Redistribution is restricted. This repository contains the download site. The desktop source is private.
