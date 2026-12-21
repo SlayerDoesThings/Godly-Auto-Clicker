@@ -1,14 +1,14 @@
-﻿# Tapline · Windows auto clicker
+﻿# Godly Auto Clicker · Windows auto clicker
 
 Repeat mouse clicks or keystrokes at a rate you choose. Portable, offline and free for personal use.
 
-**[Download v1.0.0 for Windows x64](https://github.com/SlayerDoesThings/Tapline/releases/download/v1.0.0/Tapline-1.0.0-win-x64.zip)** · [SHA-256](https://github.com/SlayerDoesThings/Tapline/releases/download/v1.0.0/SHA256SUMS.txt) · [Website](https://slayerdoesthings.github.io/Tapline/) · [Release notes](https://github.com/SlayerDoesThings/Tapline/releases)
+**[Download v1.0.1 for Windows x64](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases/download/v1.0.1/GodlyAutoClicker-1.0.1-win-x64.zip)** · [SHA-256](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases/download/v1.0.1/SHA256SUMS.txt) · [Website](https://slayerdoesthings.github.io/Godly-Auto-Clicker/) · [Release notes](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases)
 
-<img src="simple.png" alt="Tapline simple mode" width="510">
+<img src="simple.png" alt="Godly Auto Clicker simple mode" width="510">
 
 ### First run
 
-Extract the ZIP and open Tapline.exe. Requires Windows x64 with .NET Framework 4.8. The app is unsigned. Compare the ZIP's SHA-256 with the checksum before running.
+Extract the ZIP and open GodlyAutoClicker.exe. Requires Windows x64 with .NET Framework 4.8. The app is unsigned. Compare the ZIP's SHA-256 with the checksum before running.
 
 Choose **Test speed** to simulate a run. For your first live test, set a small action limit under Advanced. Move the pointer to a harmless target and press **F6**. Press **Esc** to stop. Function keys pass through to the foreground app.
 
@@ -23,3 +23,4 @@ Choose **Test speed** to simulate a run. For your first live test, set a small a
 [Advanced view](advanced.png) · [Personal use license](LICENSE.txt) · [Privacy](PRIVACY.txt)
 
 © 2026 SlayerDoesThings. Share the download link. Redistribution is restricted. This repository contains the download site. The desktop source is private.
+
