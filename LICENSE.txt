@@ -1,4 +1,4 @@
-﻿Godly Auto Clicker 1.0.1 • Personal use license
+﻿Godly Auto Clicker 1.1.0 • Personal use license
 © 2026 SlayerDoesThings. All rights reserved where applicable.
 
 SlayerDoesThings permits you to download the official binary, keep a backup and run it on your own Windows devices for personal, noncommercial purposes. You may share the official download link.
@@ -8,4 +8,5 @@ No permission is granted to redistribute, sell, sublicense, repackage or publish
 Use the app only where automated input is permitted. You control its targets and settings. The app is offered as is, without warranties to the extent allowed by law. Nothing here excludes liability that cannot lawfully be excluded.
 
 For other permissions contact SlayerDoesThings via the Godly Auto Clicker GitHub repository. Do not post private information in public issues.
+
 

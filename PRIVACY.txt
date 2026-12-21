@@ -1,7 +1,8 @@
-﻿Godly Auto Clicker 1.0.1 • Privacy
+﻿Godly Auto Clicker 1.1.0 • Privacy
 The desktop app has no network client, telemetry, account or advertising. While open it checks the selected function key and Escape. During runs it checks modifier keys, pointer location and window handles to manage input and stops. It sends simulated input to Windows. The receiving application can process and store that input.
 
 Settings, including the selected output key and saved target coordinates, and a lifetime action count are stored in %LOCALAPPDATA%\Godly Auto Clicker\settings.txt. Close Godly Auto Clicker and delete its settings folder to reset them. It keeps no typing history or screen recordings. The separate developer --test option writes renders of the app using defaults and test results to the working directory.
 
 GitHub hosts the website, downloads and public issues under its own privacy statement at https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
+
 
