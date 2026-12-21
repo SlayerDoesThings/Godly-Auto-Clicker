@@ -1,10 +1,10 @@
 ﻿# Godly Auto Clicker · Windows auto clicker
 
-A midnight and gold interface with one-click input selection, quick rates and a compact two-panel layout. Portable, offline and free for personal use.
+A Windows auto clicker with three local presets, keyboard repeat and a compact two-panel layout. Portable, offline and free for personal use.
 
-**[Download v1.1.0 for Windows x64](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases/download/v1.1.0/GodlyAutoClicker-1.1.0-win-x64.zip)** · [SHA-256](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases/download/v1.1.0/SHA256SUMS.txt) · [Website](https://slayerdoesthings.github.io/Godly-Auto-Clicker/) · [Release notes](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases)
+**[Download v1.2.0 for Windows x64](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases/download/v1.2.0/GodlyAutoClicker-1.2.0-win-x64.zip)** · [SHA-256](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases/download/v1.2.0/SHA256SUMS.txt) · [Website](https://slayerdoesthings.github.io/Godly-Auto-Clicker/) · [Release notes](https://github.com/SlayerDoesThings/Godly-Auto-Clicker/releases)
 
-<img src="simple-110.png" alt="Godly Auto Clicker simple mode" width="468">
+<img src="simple-120.png" alt="Godly Auto Clicker simple mode" width="468">
 
 ### First run
 
@@ -20,9 +20,10 @@ Choose **Test speed** to simulate a run. For your first live test, set a small a
 - Fixed coordinates, double clicks, edge and corner stops, time and action limits
 - 500 per second by default at maximum, experimental rates up to 1,000. Throughput varies with the receiving app and system load.
 
-[Advanced view](advanced-110.png) · [Personal use license](LICENSE.txt) · [Privacy](PRIVACY.txt)
+[Advanced view](advanced-120.png) · [Personal use license](LICENSE.txt) · [Privacy](PRIVACY.txt)
 
 © 2026 SlayerDoesThings. Share the download link. Redistribution is restricted. This repository contains the download site. The desktop source is private.
+
 
 
 
